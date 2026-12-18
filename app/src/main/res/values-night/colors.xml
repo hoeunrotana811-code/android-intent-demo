@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds & Surfaces (Night) -->
+    <color name="bg_screen">#120B1E</color>
+    <color name="bg_card">#1D1330</color>
+    <color name="bg_soft_violet">#2A1B45</color>
+    <color name="bg_soft_pink">#3B1530</color>
+
+    <!-- Brand Violet & Pink (Night) -->
+    <color name="violet_primary">#7C3AED</color>
+    <color name="violet_accent">#C4B5FD</color>
+    <color name="pink_secondary">#DB2777</color>
+    <color name="pink_accent">#F9A8D4</color>
+
+    <!-- Hero Gradient (Night) -->
+    <color name="gradient_start">#5B21B6</color>
+    <color name="gradient_center">#7E22CE</color>
+    <color name="gradient_end">#DB2777</color>
+
+    <!-- Typography & Strokes (Night) -->
+    <color name="text_primary">#F5F0FF</color>
+    <color name="text_secondary">#C4B5DC</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="stroke_violet">#3D2963</color>
+    <color name="stroke_pink">#831843</color>
+</resources>

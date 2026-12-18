@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Lesson6Intent</string>
+
+    <!-- Screen 1 (MainActivity) -->
+    <string name="main_badge">ANDROID INTENTS</string>
+    <string name="main_title">Intent Playground</string>
+    <string name="main_subtitle">Explore explicit, data-passing, result-returning, and implicit web intents.</string>
+    <string name="input_section_label">Message or Website URL</string>
+    <string name="url">បញ្ចូលឈ្មោះ ឬ URL គេហទំព័រ…</string>
+    <string name="actions_section_label">Choose an Intent Action</string>
+    <string name="btn_no_data">1. Go to SecondActivity (No Data)</string>
+    <string name="btn_send_data">2. Go to SecondActivity (Send Data)</string>
+    <string name="btn_get_data_back">3. Open SecondActivity (Get Data Back)</string>
+    <string name="btn_open_web">4. Open Website (Implicit Intent)</string>
+    <string name="return_result_label">Returned Result</string>
+    <string name="return_result_placeholder">Returned data from Screen-2 will appear here</string>
+    <string name="result_from_screen_2">From Screen-2: %1$s</string>
+    <string name="result_from_screen_2_empty">From Screen-2: (empty)</string>
+    <string name="error_no_browser">No browser app found to open URL</string>
+
+    <!-- Screen 2 (SecondActivity) -->
+    <string name="second_badge">SCREEN 2</string>
+    <string name="second_title">Second Activity</string>
+    <string name="second_subtitle">Inspect incoming extras or send a reply back to MainActivity.</string>
+    <string name="received_label">Incoming Data</string>
+    <string name="welcome_second">Welcome to SecondActivity!</string>
+    <string name="received_data_format">Received: %1$s</string>
+    <string name="reply_section_label">Reply to Screen 1</string>
+    <string name="reply_hint">Enter data to send back to Screen-1</string>
+    <string name="btn_send_back">Send Data Back to MainActivity</string>
+</resources>
